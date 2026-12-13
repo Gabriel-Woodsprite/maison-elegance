@@ -1,0 +1,74 @@
+{
+	"items": [
+		{
+			"id": "TJD-SATEN",
+			"nombre": "Satén",
+			"suplementoMXN": 3500,
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA", "DIV-XV"],
+			"incluidoEnPrendas": [
+				"PRD-001",
+				"PRD-004",
+				"PRD-010",
+				"PRD-018",
+				"PRD-023",
+				"PRD-028"
+			]
+		},
+		{
+			"id": "TJD-ORGANZA",
+			"nombre": "Organza",
+			"suplementoMXN": 4000,
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA", "DIV-XV"],
+			"incluidoEnPrendas": ["PRD-002", "PRD-011", "PRD-019", "PRD-026"]
+		},
+		{
+			"id": "TJD-TERCIOPELO",
+			"nombre": "Terciopelo",
+			"suplementoMXN": 5000,
+			"compatibleConDivisiones": ["DIV-GALA"],
+			"incluidoEnPrendas": ["PRD-003"]
+		},
+		{
+			"id": "TJD-SEDA",
+			"nombre": "Seda",
+			"suplementoMXN": 4500,
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA"],
+			"incluidoEnPrendas": ["PRD-005"]
+		},
+		{
+			"id": "TJD-GASA",
+			"nombre": "Gasa",
+			"suplementoMXN": 3000,
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA", "DIV-XV"],
+			"incluidoEnPrendas": ["PRD-006", "PRD-014", "PRD-020", "PRD-025"]
+		},
+		{
+			"id": "TJD-ENCAJE",
+			"nombre": "Encaje",
+			"suplementoMXN": 4800,
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA", "DIV-XV"],
+			"incluidoEnPrendas": ["PRD-008", "PRD-009", "PRD-015", "PRD-022"]
+		},
+		{
+			"id": "TJD-TUL",
+			"nombre": "Tul",
+			"suplementoMXN": 4500,
+			"compatibleConDivisiones": ["DIV-NOVIA", "DIV-XV"],
+			"incluidoEnPrendas": ["PRD-013", "PRD-017", "PRD-021", "PRD-027"]
+		},
+		{
+			"id": "TJD-MIKADO",
+			"nombre": "Mikado",
+			"suplementoMXN": 3800,
+			"compatibleConDivisiones": ["DIV-NOVIA", "DIV-XV"],
+			"incluidoEnPrendas": ["PRD-012", "PRD-024"]
+		},
+		{
+			"id": "TJD-CREPE",
+			"nombre": "Crepe",
+			"suplementoMXN": 3200,
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA"],
+			"incluidoEnPrendas": ["PRD-007", "PRD-016"]
+		}
+	]
+}

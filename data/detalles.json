@@ -1,0 +1,142 @@
+{
+	"items": [
+		{
+			"id": "DET-001",
+			"nombre": "Bordado dorado",
+			"precioMXN": 4500,
+			"compatibleConSiluetas": ["Princesa", "Línea A", "Sirena"],
+			"compatibleConDivisiones": ["DIV-GALA"],
+			"incluidoEnPrendas": ["PRD-001", "PRD-003", "PRD-005", "PRD-008"],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-002",
+			"nombre": "Cristales",
+			"precioMXN": 4500,
+			"compatibleConSiluetas": ["Princesa", "Línea A", "Columna"],
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA"],
+			"incluidoEnPrendas": ["PRD-002", "PRD-004", "PRD-007"],
+			"incompatibleCon": ["DET-003"]
+		},
+		{
+			"id": "DET-003",
+			"nombre": "Perlas",
+			"precioMXN": 3800,
+			"compatibleConSiluetas": ["Línea A", "Columna", "Sirena"],
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-NOVIA"],
+			"incluidoEnPrendas": ["PRD-003", "PRD-006", "PRD-007"],
+			"incompatibleCon": ["DET-002"]
+		},
+		{
+			"id": "DET-004",
+			"nombre": "Aplicación floral",
+			"precioMXN": 5200,
+			"compatibleConSiluetas": ["Princesa", "Línea A"],
+			"compatibleConDivisiones": ["DIV-GALA", "DIV-XV"],
+			"incluidoEnPrendas": ["PRD-001", "PRD-002", "PRD-005"],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-005",
+			"nombre": "Cinturón bordado",
+			"precioMXN": 2500,
+			"compatibleConSiluetas": ["Columna", "Línea A"],
+			"compatibleConDivisiones": ["DIV-GALA"],
+			"incluidoEnPrendas": ["PRD-004", "PRD-006", "PRD-008"],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-006",
+			"nombre": "Velo",
+			"precioMXN": 6000,
+			"compatibleConSiluetas": ["Princesa", "Línea A", "Sirena", "Columna"],
+			"compatibleConDivisiones": ["DIV-NOVIA"],
+			"incluidoEnPrendas": [
+				"PRD-009",
+				"PRD-010",
+				"PRD-011",
+				"PRD-012",
+				"PRD-013",
+				"PRD-014",
+				"PRD-015",
+				"PRD-016"
+			],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-007",
+			"nombre": "Capa",
+			"precioMXN": 5500,
+			"compatibleConSiluetas": ["Princesa", "Sirena"],
+			"compatibleConDivisiones": ["DIV-NOVIA"],
+			"incluidoEnPrendas": ["PRD-009", "PRD-011", "PRD-013", "PRD-015"],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-008",
+			"nombre": "Tocado",
+			"precioMXN": 3200,
+			"compatibleConSiluetas": ["Columna", "Línea A"],
+			"compatibleConDivisiones": ["DIV-NOVIA"],
+			"incluidoEnPrendas": ["PRD-010", "PRD-012", "PRD-014", "PRD-016"],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-009",
+			"nombre": "Tiara",
+			"precioMXN": 1800,
+			"compatibleConSiluetas": ["Princesa", "Línea A", "Sirena", "Columna"],
+			"compatibleConDivisiones": ["DIV-XV"],
+			"incluidoEnPrendas": [
+				"PRD-018",
+				"PRD-020",
+				"PRD-022",
+				"PRD-024",
+				"PRD-026",
+				"PRD-028"
+			],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-010",
+			"nombre": "Guantes",
+			"precioMXN": 1200,
+			"compatibleConSiluetas": ["Princesa", "Línea A", "Columna"],
+			"compatibleConDivisiones": ["DIV-XV"],
+			"incluidoEnPrendas": [
+				"PRD-017",
+				"PRD-019",
+				"PRD-021",
+				"PRD-023",
+				"PRD-025",
+				"PRD-027"
+			],
+			"incompatibleCon": []
+		},
+		{
+			"id": "DET-011",
+			"nombre": "Cristales XV",
+			"precioMXN": 4500,
+			"compatibleConSiluetas": ["Princesa", "Línea A", "Sirena"],
+			"compatibleConDivisiones": ["DIV-XV"],
+			"incluidoEnPrendas": [
+				"PRD-018",
+				"PRD-020",
+				"PRD-022",
+				"PRD-024",
+				"PRD-026",
+				"PRD-028"
+			],
+			"incompatibleCon": ["DET-012"]
+		},
+		{
+			"id": "DET-012",
+			"nombre": "Lazos de satén",
+			"precioMXN": 1500,
+			"compatibleConSiluetas": ["Princesa", "Línea A"],
+			"compatibleConDivisiones": ["DIV-XV"],
+			"incluidoEnPrendas": ["PRD-021"],
+			"incompatibleCon": ["DET-011"]
+		}
+	]
+}

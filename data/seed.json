@@ -1,0 +1,1009 @@
+{
+	"version": 1,
+	"fechaReferencia": "2025-06-15",
+	"divisiones": [
+		{
+			"id": "DIV-GALA",
+			"nombre": "Haute Couture",
+			"descripcion": "Alta costura y prendas de gala.",
+			"imagen": "assets/divisiones/gala.jpg"
+		},
+		{
+			"id": "DIV-NOVIA",
+			"nombre": "Bridal Couture",
+			"descripcion": "Moda nupcial y confección personalizada.",
+			"imagen": "assets/divisiones/novia.jpg"
+		},
+		{
+			"id": "DIV-XV",
+			"nombre": "Quinceañera Couture",
+			"descripcion": "Vestidos para celebraciones de XV años.",
+			"imagen": "assets/divisiones/xv.jpg"
+		}
+	],
+	"colecciones": [
+		{
+			"id": "COL-GAL-01",
+			"nombre": "Nuit d'Or",
+			"divisionId": "DIV-GALA",
+			"temporada": "Otoño-Invierno 2025",
+			"descripcion": "Gala nocturna con bordados dorados.",
+			"imagen": "assets/colecciones/nuit-dor.jpg",
+			"activa": true
+		},
+		{
+			"id": "COL-GAL-02",
+			"nombre": "Velours Noir",
+			"divisionId": "DIV-GALA",
+			"temporada": "Primavera-Verano 2025",
+			"descripcion": "Terciopelos profundos y siluetas dramáticas.",
+			"imagen": "assets/colecciones/velours-noir.jpg",
+			"activa": true
+		},
+		{
+			"id": "COL-NOV-01",
+			"nombre": "Jardin Blanc",
+			"divisionId": "DIV-NOVIA",
+			"temporada": "2025",
+			"descripcion": "Novia clásica con encajes florales.",
+			"imagen": "assets/colecciones/jardin-blanc.jpg",
+			"activa": true
+		},
+		{
+			"id": "COL-NOV-02",
+			"nombre": "Lumière",
+			"divisionId": "DIV-NOVIA",
+			"temporada": "2025",
+			"descripcion": "Novia moderna con líneas limpias y pedrería sutil.",
+			"imagen": "assets/colecciones/lumiere.jpg",
+			"activa": true
+		},
+		{
+			"id": "COL-XV-01",
+			"nombre": "Rosa Imperial",
+			"divisionId": "DIV-XV",
+			"temporada": "2025",
+			"descripcion": "XV con volúmenes y tonos rosados.",
+			"imagen": "assets/colecciones/rosa-imperial.jpg",
+			"activa": true
+		},
+		{
+			"id": "COL-XV-02",
+			"nombre": "Princesa de Cristal",
+			"divisionId": "DIV-XV",
+			"temporada": "2025",
+			"descripcion": "XV con cristales y siluetas de princesa.",
+			"imagen": "assets/colecciones/princesa-cristal.jpg",
+			"activa": true
+		}
+	],
+	"prendas": [
+		{
+			"id": "PRD-001",
+			"codigo": "GAL-001",
+			"nombre": "Vestido Nuit Étoilée",
+			"imagenes": [
+				"assets/prendas/gal-001-a.jpg",
+				"assets/prendas/gal-001-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-01",
+			"material": "Satén",
+			"color": "Negro",
+			"silueta": "Princesa",
+			"precioMXN": 42000,
+			"activa": true,
+			"descripcion": "Vestido de gala con bordado dorado y falda amplia.",
+			"complementosCompatibles": ["DET-001", "DET-004"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+		{
+			"id": "PRD-002",
+			"codigo": "GAL-002",
+			"nombre": "Vestido Or Céleste",
+			"imagenes": [
+				"assets/prendas/gal-002-a.jpg",
+				"assets/prendas/gal-002-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-01",
+			"material": "Organza",
+			"color": "Dorado",
+			"silueta": "Línea A",
+			"precioMXN": 38500,
+			"activa": true,
+			"descripcion": "Organza dorada con aplicación de cristales.",
+			"complementosCompatibles": ["DET-002", "DET-004"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+		{
+			"id": "PRD-003",
+			"codigo": "GAL-003",
+			"nombre": "Vestido Velours Rouge",
+			"imagenes": [
+				"assets/prendas/gal-003-a.jpg",
+				"assets/prendas/gal-003-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-02",
+			"material": "Terciopelo",
+			"color": "Rojo",
+			"silueta": "Sirena",
+			"precioMXN": 45000,
+			"activa": true,
+			"descripcion": "Terciopelo rojo con escote pronunciado.",
+			"complementosCompatibles": ["DET-001", "DET-003"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+		{
+			"id": "PRD-004",
+			"codigo": "GAL-004",
+			"nombre": "Vestido Noir Perle",
+			"imagenes": [
+				"assets/prendas/gal-004-a.jpg",
+				"assets/prendas/gal-004-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-02",
+			"material": "Satén",
+			"color": "Negro",
+			"silueta": "Columna",
+			"precioMXN": 36000,
+			"activa": true,
+			"descripcion": "Satén negro con perlas bordadas.",
+			"complementosCompatibles": ["DET-002", "DET-005"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+		{
+			"id": "PRD-005",
+			"codigo": "GAL-005",
+			"nombre": "Vestido Émeraude",
+			"imagenes": [
+				"assets/prendas/gal-005-a.jpg",
+				"assets/prendas/gal-005-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-01",
+			"material": "Seda",
+			"color": "Verde",
+			"silueta": "Princesa",
+			"precioMXN": 48000,
+			"activa": true,
+			"descripcion": "Seda verde esmeralda con pedrería.",
+			"complementosCompatibles": ["DET-001", "DET-004"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+		{
+			"id": "PRD-006",
+			"codigo": "GAL-006",
+			"nombre": "Vestido Nuit Plissé",
+			"imagenes": [
+				"assets/prendas/gal-006-a.jpg",
+				"assets/prendas/gal-006-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-02",
+			"material": "Gasa",
+			"color": "Azul noche",
+			"silueta": "Línea A",
+			"precioMXN": 39500,
+			"activa": true,
+			"descripcion": "Gasa plisada azul noche con cinturón bordado.",
+			"complementosCompatibles": ["DET-003", "DET-005"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+		{
+			"id": "PRD-007",
+			"codigo": "GAL-007",
+			"nombre": "Vestido Rouge Sculpté",
+			"imagenes": [
+				"assets/prendas/gal-007-a.jpg",
+				"assets/prendas/gal-007-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-01",
+			"material": "Crepe",
+			"color": "Rojo",
+			"silueta": "Sirena",
+			"precioMXN": 41000,
+			"activa": true,
+			"descripcion": "Crepe rojo con escote asimétrico.",
+			"complementosCompatibles": ["DET-002", "DET-003"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+		{
+			"id": "PRD-008",
+			"codigo": "GAL-008",
+			"nombre": "Vestido Ivoire Doré",
+			"imagenes": [
+				"assets/prendas/gal-008-a.jpg",
+				"assets/prendas/gal-008-b.jpg"
+			],
+			"categoria": "gala",
+			"coleccionId": "COL-GAL-02",
+			"material": "Encaje",
+			"color": "Marfil",
+			"silueta": "Columna",
+			"precioMXN": 37000,
+			"activa": true,
+			"descripcion": "Encaje marfil con detalles dorados.",
+			"complementosCompatibles": ["DET-001", "DET-005"],
+			"atributosExtra": { "tipo": "Gala" }
+		},
+
+		{
+			"id": "PRD-009",
+			"codigo": "NOV-001",
+			"nombre": "Vestido Jardin Blanc",
+			"imagenes": [
+				"assets/prendas/nov-001-a.jpg",
+				"assets/prendas/nov-001-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-01",
+			"material": "Encaje",
+			"color": "Blanco",
+			"silueta": "Princesa",
+			"precioMXN": 58000,
+			"activa": true,
+			"descripcion": "Encaje floral con velo largo.",
+			"complementosCompatibles": ["DET-006", "DET-007"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Catedral",
+				"tipoEscote": "Corazón",
+				"incluyeVelo": true,
+				"tiempoConfeccionDias": 90
+			}
+		},
+		{
+			"id": "PRD-010",
+			"codigo": "NOV-002",
+			"nombre": "Vestido Lumière",
+			"imagenes": [
+				"assets/prendas/nov-002-a.jpg",
+				"assets/prendas/nov-002-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-02",
+			"material": "Satén",
+			"color": "Marfil",
+			"silueta": "Línea A",
+			"precioMXN": 52000,
+			"activa": true,
+			"descripcion": "Satén marfil con pedrería sutil.",
+			"complementosCompatibles": ["DET-006", "DET-008"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Vals",
+				"tipoEscote": "Ilusión",
+				"incluyeVelo": false,
+				"tiempoConfeccionDias": 75
+			}
+		},
+		{
+			"id": "PRD-011",
+			"codigo": "NOV-003",
+			"nombre": "Vestido Fleur Sauvage",
+			"imagenes": [
+				"assets/prendas/nov-003-a.jpg",
+				"assets/prendas/nov-003-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-01",
+			"material": "Organza",
+			"color": "Blanco",
+			"silueta": "Princesa",
+			"precioMXN": 61000,
+			"activa": true,
+			"descripcion": "Organza con flores bordadas a mano.",
+			"complementosCompatibles": ["DET-006", "DET-007"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Catedral",
+				"tipoEscote": "Palabra de honor",
+				"incluyeVelo": true,
+				"tiempoConfeccionDias": 100
+			}
+		},
+		{
+			"id": "PRD-012",
+			"codigo": "NOV-004",
+			"nombre": "Vestido Perle Blanche",
+			"imagenes": [
+				"assets/prendas/nov-004-a.jpg",
+				"assets/prendas/nov-004-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-02",
+			"material": "Mikado",
+			"color": "Blanco",
+			"silueta": "Columna",
+			"precioMXN": 49500,
+			"activa": true,
+			"descripcion": "Mikado estructurado con perlas en el escote.",
+			"complementosCompatibles": ["DET-006", "DET-008"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Corto",
+				"tipoEscote": "Recto",
+				"incluyeVelo": false,
+				"tiempoConfeccionDias": 70
+			}
+		},
+		{
+			"id": "PRD-013",
+			"codigo": "NOV-005",
+			"nombre": "Vestido Ciel de Tulle",
+			"imagenes": [
+				"assets/prendas/nov-005-a.jpg",
+				"assets/prendas/nov-005-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-01",
+			"material": "Tul",
+			"color": "Marfil",
+			"silueta": "Princesa",
+			"precioMXN": 55000,
+			"activa": true,
+			"descripcion": "Tul vaporoso con aplicación de encaje.",
+			"complementosCompatibles": ["DET-006", "DET-007"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Vals",
+				"tipoEscote": "Corazón",
+				"incluyeVelo": true,
+				"tiempoConfeccionDias": 85
+			}
+		},
+		{
+			"id": "PRD-014",
+			"codigo": "NOV-006",
+			"nombre": "Vestido Rose Poudré",
+			"imagenes": [
+				"assets/prendas/nov-006-a.jpg",
+				"assets/prendas/nov-006-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-02",
+			"material": "Gasa",
+			"color": "Rosa palo",
+			"silueta": "Línea A",
+			"precioMXN": 53000,
+			"activa": true,
+			"descripcion": "Gasa rosa palo con cinturón bordado.",
+			"complementosCompatibles": ["DET-006", "DET-008"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Corto",
+				"tipoEscote": "Ilusión",
+				"incluyeVelo": false,
+				"tiempoConfeccionDias": 80
+			}
+		},
+		{
+			"id": "PRD-015",
+			"codigo": "NOV-007",
+			"nombre": "Vestido Ivoire Dentelle",
+			"imagenes": [
+				"assets/prendas/nov-007-a.jpg",
+				"assets/prendas/nov-007-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-01",
+			"material": "Encaje",
+			"color": "Marfil",
+			"silueta": "Sirena",
+			"precioMXN": 57000,
+			"activa": true,
+			"descripcion": "Encaje marfil con cola desmontable.",
+			"complementosCompatibles": ["DET-006", "DET-007"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Catedral",
+				"tipoEscote": "Palabra de honor",
+				"incluyeVelo": true,
+				"tiempoConfeccionDias": 95
+			}
+		},
+		{
+			"id": "PRD-016",
+			"codigo": "NOV-008",
+			"nombre": "Vestido Blanc Moderne",
+			"imagenes": [
+				"assets/prendas/nov-008-a.jpg",
+				"assets/prendas/nov-008-b.jpg"
+			],
+			"categoria": "novia",
+			"coleccionId": "COL-NOV-02",
+			"material": "Crepe",
+			"color": "Blanco",
+			"silueta": "Columna",
+			"precioMXN": 48000,
+			"activa": true,
+			"descripcion": "Crepe minimalista con escote asimétrico.",
+			"complementosCompatibles": ["DET-006", "DET-008"],
+			"atributosExtra": {
+				"tipo": "Novia",
+				"largoVelo": "Corto",
+				"tipoEscote": "Asimétrico",
+				"incluyeVelo": false,
+				"tiempoConfeccionDias": 65
+			}
+		},
+
+		{
+			"id": "PRD-017",
+			"codigo": "XV-001",
+			"nombre": "Vestido Rosa Imperial",
+			"imagenes": [
+				"assets/prendas/xv-001-a.jpg",
+				"assets/prendas/xv-001-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-01",
+			"material": "Tul",
+			"color": "Rosa",
+			"silueta": "Princesa",
+			"precioMXN": 18000,
+			"activa": true,
+			"descripcion": "Tul rosa con aplicación de flores.",
+			"complementosCompatibles": ["DET-009", "DET-010"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Floral",
+				"incluyeTiara": false,
+				"edadSugerida": 15,
+				"colorSecundario": "Dorado"
+			}
+		},
+		{
+			"id": "PRD-018",
+			"codigo": "XV-002",
+			"nombre": "Vestido Princesa de Cristal",
+			"imagenes": [
+				"assets/prendas/xv-002-a.jpg",
+				"assets/prendas/xv-002-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-02",
+			"material": "Satén",
+			"color": "Azul cielo",
+			"silueta": "Princesa",
+			"precioMXN": 21000,
+			"activa": true,
+			"descripcion": "Satén azul con cristales bordados.",
+			"complementosCompatibles": ["DET-009", "DET-011"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Cristal",
+				"incluyeTiara": true,
+				"edadSugerida": 15,
+				"colorSecundario": "Plateado"
+			}
+		},
+		{
+			"id": "PRD-019",
+			"codigo": "XV-003",
+			"nombre": "Vestido Jardín Secreto",
+			"imagenes": [
+				"assets/prendas/xv-003-a.jpg",
+				"assets/prendas/xv-003-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-01",
+			"material": "Organza",
+			"color": "Verde menta",
+			"silueta": "Línea A",
+			"precioMXN": 19500,
+			"activa": true,
+			"descripcion": "Organza verde menta con mariposas bordadas.",
+			"complementosCompatibles": ["DET-009", "DET-010"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Jardín",
+				"incluyeTiara": false,
+				"edadSugerida": 15,
+				"colorSecundario": "Rosa"
+			}
+		},
+		{
+			"id": "PRD-020",
+			"codigo": "XV-004",
+			"nombre": "Vestido Noche Estrellada",
+			"imagenes": [
+				"assets/prendas/xv-004-a.jpg",
+				"assets/prendas/xv-004-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-02",
+			"material": "Gasa",
+			"color": "Azul marino",
+			"silueta": "Sirena",
+			"precioMXN": 22500,
+			"activa": true,
+			"descripcion": "Gasa azul marino con estrellas de cristal.",
+			"complementosCompatibles": ["DET-009", "DET-011"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Estelar",
+				"incluyeTiara": true,
+				"edadSugerida": 15,
+				"colorSecundario": "Plateado"
+			}
+		},
+		{
+			"id": "PRD-021",
+			"codigo": "XV-005",
+			"nombre": "Vestido Dulce Sueño",
+			"imagenes": [
+				"assets/prendas/xv-005-a.jpg",
+				"assets/prendas/xv-005-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-01",
+			"material": "Tul",
+			"color": "Lila",
+			"silueta": "Princesa",
+			"precioMXN": 18500,
+			"activa": true,
+			"descripcion": "Tul lila con lazos de satén.",
+			"complementosCompatibles": ["DET-009", "DET-010"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Dulce",
+				"incluyeTiara": false,
+				"edadSugerida": 15,
+				"colorSecundario": "Blanco"
+			}
+		},
+		{
+			"id": "PRD-022",
+			"codigo": "XV-006",
+			"nombre": "Vestido Mariposa",
+			"imagenes": [
+				"assets/prendas/xv-006-a.jpg",
+				"assets/prendas/xv-006-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-02",
+			"material": "Encaje",
+			"color": "Rosa",
+			"silueta": "Línea A",
+			"precioMXN": 20000,
+			"activa": true,
+			"descripcion": "Encaje rosa con mariposas aplicadas.",
+			"complementosCompatibles": ["DET-009", "DET-011"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Mariposa",
+				"incluyeTiara": true,
+				"edadSugerida": 15,
+				"colorSecundario": "Dorado"
+			}
+		},
+		{
+			"id": "PRD-023",
+			"codigo": "XV-007",
+			"nombre": "Vestido Coral",
+			"imagenes": [
+				"assets/prendas/xv-007-a.jpg",
+				"assets/prendas/xv-007-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-01",
+			"material": "Satén",
+			"color": "Coral",
+			"silueta": "Columna",
+			"precioMXN": 17500,
+			"activa": true,
+			"descripcion": "Satén coral con escote cruzado.",
+			"complementosCompatibles": ["DET-009", "DET-010"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Tropical",
+				"incluyeTiara": false,
+				"edadSugerida": 15,
+				"colorSecundario": "Dorado"
+			}
+		},
+		{
+			"id": "PRD-024",
+			"codigo": "XV-008",
+			"nombre": "Vestido Perla",
+			"imagenes": [
+				"assets/prendas/xv-008-a.jpg",
+				"assets/prendas/xv-008-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-02",
+			"material": "Mikado",
+			"color": "Blanco",
+			"silueta": "Línea A",
+			"precioMXN": 19000,
+			"activa": true,
+			"descripcion": "Mikado blanco con perlas en el corpiño.",
+			"complementosCompatibles": ["DET-009", "DET-011"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Clásico",
+				"incluyeTiara": true,
+				"edadSugerida": 15,
+				"colorSecundario": "Plateado"
+			}
+		},
+		{
+			"id": "PRD-025",
+			"codigo": "XV-009",
+			"nombre": "Vestido Fuego",
+			"imagenes": [
+				"assets/prendas/xv-009-a.jpg",
+				"assets/prendas/xv-009-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-01",
+			"material": "Gasa",
+			"color": "Rojo",
+			"silueta": "Sirena",
+			"precioMXN": 21500,
+			"activa": true,
+			"descripcion": "Gasa roja con detalles de cristal.",
+			"complementosCompatibles": ["DET-009", "DET-010"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Fuego",
+				"incluyeTiara": false,
+				"edadSugerida": 15,
+				"colorSecundario": "Dorado"
+			}
+		},
+		{
+			"id": "PRD-026",
+			"codigo": "XV-010",
+			"nombre": "Vestido Aqua",
+			"imagenes": [
+				"assets/prendas/xv-010-a.jpg",
+				"assets/prendas/xv-010-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-02",
+			"material": "Organza",
+			"color": "Aqua",
+			"silueta": "Princesa",
+			"precioMXN": 20500,
+			"activa": true,
+			"descripcion": "Organza aqua con pedrería sutil.",
+			"complementosCompatibles": ["DET-009", "DET-011"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Acuático",
+				"incluyeTiara": true,
+				"edadSugerida": 15,
+				"colorSecundario": "Plateado"
+			}
+		},
+		{
+			"id": "PRD-027",
+			"codigo": "XV-011",
+			"nombre": "Vestido Lavanda",
+			"imagenes": [
+				"assets/prendas/xv-011-a.jpg",
+				"assets/prendas/xv-011-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-01",
+			"material": "Tul",
+			"color": "Lavanda",
+			"silueta": "Línea A",
+			"precioMXN": 18500,
+			"activa": true,
+			"descripcion": "Tul lavanda con flores bordadas.",
+			"complementosCompatibles": ["DET-009", "DET-010"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Floral",
+				"incluyeTiara": false,
+				"edadSugerida": 15,
+				"colorSecundario": "Blanco"
+			}
+		},
+		{
+			"id": "PRD-028",
+			"codigo": "XV-012",
+			"nombre": "Vestido Gala XV",
+			"imagenes": [
+				"assets/prendas/xv-012-a.jpg",
+				"assets/prendas/xv-012-b.jpg"
+			],
+			"categoria": "xv",
+			"coleccionId": "COL-XV-02",
+			"material": "Satén",
+			"color": "Dorado",
+			"silueta": "Columna",
+			"precioMXN": 23000,
+			"activa": true,
+			"descripcion": "Satén dorado con escote halter.",
+			"complementosCompatibles": ["DET-009", "DET-011"],
+			"atributosExtra": {
+				"tipo": "XV",
+				"tema": "Gala",
+				"incluyeTiara": true,
+				"edadSugerida": 15,
+				"colorSecundario": "Cristal"
+			}
+		}
+	],
+	"clientes": [
+		{
+			"id": "CLI-001",
+			"nombre": "Valentina Ríos",
+			"correo": "valentina.rios@example.com",
+			"telefono": "555-0101",
+			"esFicticio": true,
+			"activo": true,
+			"favoritos": ["PRD-009", "PRD-017"],
+			"fechaRegistro": "2025-01-10"
+		},
+		{
+			"id": "CLI-002",
+			"nombre": "Camila Torres",
+			"correo": "camila.torres@example.com",
+			"telefono": "555-0102",
+			"esFicticio": true,
+			"activo": true,
+			"favoritos": ["PRD-018", "PRD-010"],
+			"fechaRegistro": "2025-02-14"
+		},
+		{
+			"id": "CLI-003",
+			"nombre": "Daniela Méndez",
+			"correo": "daniela.mendez@example.com",
+			"telefono": "555-0103",
+			"esFicticio": true,
+			"activo": true,
+			"favoritos": ["PRD-003", "PRD-022"],
+			"fechaRegistro": "2025-03-05"
+		}
+	],
+	"citas": [
+		{
+			"id": "CIT-001",
+			"clienteId": "CLI-001",
+			"servicio": "Prueba de vestido de novia",
+			"fecha": "2025-06-20",
+			"hora": "11:00",
+			"divisionId": "DIV-NOVIA",
+			"referenciaDisenoId": "PRD-009",
+			"referenciaCotizacionId": null,
+			"estado": "pendiente",
+			"historial": []
+		},
+		{
+			"id": "CIT-002",
+			"clienteId": "CLI-002",
+			"servicio": "Asesoría XV",
+			"fecha": "2025-06-21",
+			"hora": "10:00",
+			"divisionId": "DIV-XV",
+			"referenciaDisenoId": "PRD-018",
+			"referenciaCotizacionId": null,
+			"estado": "confirmada",
+			"historial": [{ "fecha": "2025-06-10", "accion": "confirmada" }]
+		}
+	],
+	"cotizaciones": [
+		{
+			"id": "COT-2025-0001",
+			"fecha": "2025-06-01",
+			"clienteId": "CLI-002",
+			"configuracion": {
+				"tipo": "XV",
+				"siluetaId": "SIL-PRINCESA",
+				"tejidoId": "TJD-TUL",
+				"colorId": "COLOR-ROSA",
+				"detallesIds": ["DET-009", "DET-010"],
+				"confeccionId": "CON-MEDIDA",
+				"medidas": { "busto": 85, "cintura": 65, "cadera": 90 },
+				"prendaBaseId": "PRD-017"
+			},
+			"desglose": {
+				"base": 18000,
+				"tejido": 4500,
+				"extras": 6300,
+				"confeccion": 5000
+			},
+			"totalMXN": 33800,
+			"estado": "referenciada",
+			"encargoId": "ENC-001"
+		}
+	],
+	"encargos": [
+		{
+			"id": "ENC-001",
+			"cotizacionId": "COT-2025-0001",
+			"clienteId": "CLI-002",
+			"fechaCreacion": "2025-06-02",
+			"fechaEstimada": "2025-09-02",
+			"etapas": [
+				{
+					"nombre": "consulta",
+					"completada": true,
+					"fechaCompletada": "2025-06-02",
+					"nota": ""
+				},
+				{
+					"nombre": "diseno",
+					"completada": true,
+					"fechaCompletada": "2025-06-05",
+					"nota": ""
+				},
+				{
+					"nombre": "seleccion_materiales",
+					"completada": true,
+					"fechaCompletada": "2025-06-08",
+					"nota": ""
+				},
+				{
+					"nombre": "corte",
+					"completada": false,
+					"fechaCompletada": null,
+					"nota": ""
+				},
+				{
+					"nombre": "confeccion",
+					"completada": false,
+					"fechaCompletada": null,
+					"nota": ""
+				},
+				{
+					"nombre": "prueba",
+					"completada": false,
+					"fechaCompletada": null,
+					"nota": ""
+				},
+				{
+					"nombre": "ajustes",
+					"completada": false,
+					"fechaCompletada": null,
+					"nota": ""
+				},
+				{
+					"nombre": "entrega",
+					"completada": false,
+					"fechaCompletada": null,
+					"nota": ""
+				}
+			],
+			"estado": "en_proceso",
+			"historial": [{ "fecha": "2025-06-02", "accion": "creado" }]
+		}
+	],
+	"tecnicas": [
+		{
+			"id": "TEC-001",
+			"nombre": "Bordado a mano",
+			"descripcion": "Bordado artesanal con hilos de seda.",
+			"imagen": "assets/tecnicas/bordado.jpg",
+			"materiales": ["Seda", "Hilo dorado"]
+		},
+		{
+			"id": "TEC-002",
+			"nombre": "Aplicación de cristales",
+			"descripcion": "Colocación de cristales Swarovski.",
+			"imagen": "assets/tecnicas/cristales.jpg",
+			"materiales": ["Cristal", "Pegamento especial"]
+		},
+		{
+			"id": "TEC-003",
+			"nombre": "Encaje de bolillos",
+			"descripcion": "Encaje tradicional hecho a mano.",
+			"imagen": "assets/tecnicas/bolillos.jpg",
+			"materiales": ["Hilo de algodón"]
+		},
+		{
+			"id": "TEC-004",
+			"nombre": "Plisado",
+			"descripcion": "Plisado artesanal de gasa y tul.",
+			"imagen": "assets/tecnicas/plisado.jpg",
+			"materiales": ["Gasa", "Tul"]
+		},
+		{
+			"id": "TEC-005",
+			"nombre": "Pedrería",
+			"descripcion": "Aplicación de perlas y piedras.",
+			"imagen": "assets/tecnicas/pedreria.jpg",
+			"materiales": ["Perlas", "Piedras"]
+		},
+		{
+			"id": "TEC-006",
+			"nombre": "Bordado en pedrería",
+			"descripcion": "Combinación de bordado y pedrería.",
+			"imagen": "assets/tecnicas/bordado-pedreria.jpg",
+			"materiales": ["Hilo", "Perlas", "Cristales"]
+		}
+	],
+	"eventos": [
+		{
+			"id": "EVE-001",
+			"titulo": "Desfile Otoño-Invierno 2024",
+			"fecha": "2024-11-15",
+			"lugar": "Palacio de Bellas Artes",
+			"descripcion": "Presentación de la colección Nuit d'Or.",
+			"esPasado": true
+		},
+		{
+			"id": "EVE-002",
+			"titulo": "Exposición Bridal 2025",
+			"fecha": "2025-03-10",
+			"lugar": "Centro de Convenciones",
+			"descripcion": "Muestra de vestidos de novia.",
+			"esPasado": true
+		},
+		{
+			"id": "EVE-003",
+			"titulo": "Desfile Primavera-Verano 2025",
+			"fecha": "2025-09-20",
+			"lugar": "Teatro Degollado",
+			"descripcion": "Presentación de la colección Velours Noir.",
+			"esPasado": false
+		},
+		{
+			"id": "EVE-004",
+			"titulo": "Gala XV Años 2025",
+			"fecha": "2025-10-05",
+			"lugar": "Hotel Camino Real",
+			"descripcion": "Evento especial para quinceañeras.",
+			"esPasado": false
+		}
+	],
+	"articulos": [
+		{
+			"id": "ART-001",
+			"titulo": "El arte del bordado a mano",
+			"categoria": "Savoir-Faire",
+			"contenido": "Descubre el proceso del bordado artesanal...",
+			"imagen": "assets/articulos/art-001.jpg",
+			"vinculosCatalogo": ["PRD-001", "PRD-005"]
+		},
+		{
+			"id": "ART-002",
+			"titulo": "Cómo elegir tu vestido de novia",
+			"categoria": "Consejos",
+			"contenido": "Guía para seleccionar el vestido ideal...",
+			"imagen": "assets/articulos/art-002.jpg",
+			"vinculosCatalogo": ["PRD-009", "PRD-010", "PRD-011"]
+		},
+		{
+			"id": "ART-003",
+			"titulo": "Tendencias XV 2025",
+			"categoria": "Tendencias",
+			"contenido": "Colores y siluetas para quinceañeras...",
+			"imagen": "assets/articulos/art-003.jpg",
+			"vinculosCatalogo": ["PRD-017", "PRD-018", "PRD-019"]
+		},
+		{
+			"id": "ART-004",
+			"titulo": "La pasarela como arte",
+			"categoria": "Runway",
+			"contenido": "Historia de los desfiles de moda...",
+			"imagen": "assets/articulos/art-004.jpg",
+			"vinculosCatalogo": ["PRD-003", "PRD-007"]
+		},
+		{
+			"id": "ART-005",
+			"titulo": "Cuidado de prendas de gala",
+			"categoria": "Consejos",
+			"contenido": "Recomendaciones para conservar tus vestidos...",
+			"imagen": "assets/articulos/art-005.jpg",
+			"vinculosCatalogo": ["PRD-004", "PRD-008"]
+		},
+		{
+			"id": "ART-006",
+			"titulo": "Detrás de Maison Élégance",
+			"categoria": "La Maison",
+			"contenido": "Conoce nuestra filosofía y taller...",
+			"imagen": "assets/articulos/art-006.jpg",
+			"vinculosCatalogo": ["PRD-012", "PRD-016"]
+		}
+	]
+}

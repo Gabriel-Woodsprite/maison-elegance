@@ -1,0 +1,25 @@
+{
+	"items": [
+		{
+			"id": "CON-ESTANDAR",
+			"nombre": "Confección estándar",
+			"costoMXN": 3500,
+			"requiereMedidas": false,
+			"diasEstimados": 45
+		},
+		{
+			"id": "CON-MEDIDA",
+			"nombre": "Confección a medida",
+			"costoMXN": 5000,
+			"requiereMedidas": true,
+			"diasEstimados": 60
+		},
+		{
+			"id": "CON-PREMIUM",
+			"nombre": "Confección premium",
+			"costoMXN": 7500,
+			"requiereMedidas": true,
+			"diasEstimados": 90
+		}
+	]
+}

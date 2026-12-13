@@ -1,0 +1,34 @@
+{
+	"items": [
+		{
+			"id": "SRV-001",
+			"nombre": "Asesoría de imagen",
+			"divisionId": "DIV-GALA",
+			"duracionMin": 60
+		},
+		{
+			"id": "SRV-002",
+			"nombre": "Prueba de vestido de novia",
+			"divisionId": "DIV-NOVIA",
+			"duracionMin": 60
+		},
+		{
+			"id": "SRV-003",
+			"nombre": "Asesoría XV",
+			"divisionId": "DIV-XV",
+			"duracionMin": 60
+		},
+		{
+			"id": "SRV-004",
+			"nombre": "Diseño personalizado",
+			"divisionId": "DIV-GALA",
+			"duracionMin": 90
+		},
+		{
+			"id": "SRV-005",
+			"nombre": "Selección de materiales",
+			"divisionId": "DIV-NOVIA",
+			"duracionMin": 90
+		}
+	]
+}
